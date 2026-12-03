@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 23:12",
+ "updated": "2026-12-03 23:30",
  "total_views": 65,
  "total_note": "Approximate, YouTube count from Studio",
  "platforms": [
@@ -8,21 +8,35 @@
    "handle": "Clip Wave",
    "clips": 4,
    "views": 65,
-   "status": "live"
+   "status": "live",
+   "url": "https://www.youtube.com/@MiniShogl",
+   "links": [
+    {"label": "Short 1", "url": "https://youtube.com/shorts/byKCLTX2IuY"},
+    {"label": "Short 2", "url": "https://youtube.com/shorts/XH-HYM-j81k"},
+    {"label": "Short 3", "url": "https://youtube.com/shorts/SbtACVXGtRI"},
+    {"label": "Short 4", "url": "https://youtube.com/shorts/L31lAkHwQTc"}
+   ]
   },
   {
    "name": "Instagram",
    "handle": "@clipwave.eg",
    "clips": 2,
    "views": 0,
-   "status": "live"
+   "status": "live",
+   "url": "https://www.instagram.com/clipwave.eg/",
+   "links": [
+    {"label": "Reel 1", "url": "https://www.instagram.com/clipwave.eg/reel/Dgf773Qspmf/"},
+    {"label": "Reel 2", "url": "https://www.instagram.com/clipwave.eg/reel/Dgf7pD_MRr8/"}
+   ]
   },
   {
    "name": "TikTok",
    "handle": "no account yet",
    "clips": 0,
    "views": 0,
-   "status": "not started"
+   "status": "not started",
+   "url": "",
+   "links": []
   }
  ],
  "earnings": [
