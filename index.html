@@ -9,6 +9,7 @@ h2{font-size:14px;color:var(--mu);font-weight:600;margin:24px 0 8px;text-transfo
 .row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:8px}
 .row small{display:block;color:var(--mu);font-size:12px}.v{font-size:20px;font-weight:700;white-space:nowrap}
 .tag{font-size:11px;color:var(--mu);border:1px solid var(--bd);border-radius:20px;padding:1px 8px;margin-inline-start:6px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;margin-bottom:8px}.card .row{border:0;margin:0;background:none}.lk{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px 14px}.lk a,.pf{color:var(--ac);text-decoration:none}.lk a{border:1px solid var(--bd);border-radius:20px;padding:6px 12px;font-size:14px}
 </style></head><body>
 <h1>Clip Wave</h1><div class="sub" id="up">Loading…</div>
 <div class="big"><b id="tot">–</b><span>total views (المشاهدات)</span><div class="sub" id="tn" style="margin:6px 0 0"></div></div>
@@ -18,7 +19,7 @@ h2{font-size:14px;color:var(--mu);font-weight:600;margin:24px 0 8px;text-transfo
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{
 up.textContent="Updated "+d.updated;tot.textContent=(d.total_views??"–").toLocaleString();tn.textContent=d.total_note||"";
-pl.innerHTML=d.platforms.map(p=>`<div class="row"><div>${e(p.name)}<span class="tag">${e(p.status)}</span><small>${e(p.handle)} · ${p.clips} clips</small></div><div class="v">${p.views==null?"–":p.views.toLocaleString()}</div></div>`).join("");
+pl.innerHTML=d.platforms.map(p=>{const L=(p.links||[]).map(l=>`<a href="${e(l.url)}" target="_blank" rel="noopener">${e(l.label)}</a>`).join("");const H=p.url?`<a class="pf" href="${e(p.url)}" target="_blank" rel="noopener">${e(p.handle)} ↗</a>`:e(p.handle);return `<div class="card"><div class="row"><div>${e(p.name)}<span class="tag">${e(p.status)}</span><small>${H} · ${p.clips} clips</small></div><div class="v">${p.views==null?"–":p.views.toLocaleString()}</div></div>${L?`<div class="lk">${L}</div>`:""}</div>`}).join("");
 er.innerHTML=d.earnings.map(p=>`<div class="row"><div>${e(p.name)}<span class="tag">${e(p.status)}</span><small>${e(p.note)}</small></div><div class="v">$${Number(p.amount).toFixed(2)}</div></div>`).join("");
 }).catch(()=>{up.textContent="Could not load data.json"});
 </script></body></html>
