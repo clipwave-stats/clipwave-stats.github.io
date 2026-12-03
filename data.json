@@ -1,20 +1,36 @@
 {
- "updated": "2026-12-03 23:30",
- "total_views": 65,
- "total_note": "Approximate, YouTube count from Studio",
+ "updated": "2026-12-04 00:05",
+ "total_views": 73,
+ "total_note": "",
  "platforms": [
   {
    "name": "YouTube",
    "handle": "Clip Wave",
-   "clips": 4,
-   "views": 65,
+   "clips": 5,
+   "views": 73,
    "status": "live",
    "url": "https://www.youtube.com/@MiniShogl",
    "links": [
-    {"label": "Short 1", "url": "https://youtube.com/shorts/byKCLTX2IuY"},
-    {"label": "Short 2", "url": "https://youtube.com/shorts/XH-HYM-j81k"},
-    {"label": "Short 3", "url": "https://youtube.com/shorts/SbtACVXGtRI"},
-    {"label": "Short 4", "url": "https://youtube.com/shorts/L31lAkHwQTc"}
+    {
+     "label": "Short 1",
+     "url": "https://youtube.com/shorts/byKCLTX2IuY"
+    },
+    {
+     "label": "Short 2",
+     "url": "https://youtube.com/shorts/XH-HYM-j81k"
+    },
+    {
+     "label": "Short 3",
+     "url": "https://youtube.com/shorts/SbtACVXGtRI"
+    },
+    {
+     "label": "Short 4",
+     "url": "https://youtube.com/shorts/L31lAkHwQTc"
+    },
+    {
+     "label": "Short 5",
+     "url": "https://youtube.com/shorts/DZg8PlCqSTs"
+    }
    ]
   },
   {
@@ -25,8 +41,14 @@
    "status": "live",
    "url": "https://www.instagram.com/clipwave.eg/",
    "links": [
-    {"label": "Reel 1", "url": "https://www.instagram.com/clipwave.eg/reel/Dgf773Qspmf/"},
-    {"label": "Reel 2", "url": "https://www.instagram.com/clipwave.eg/reel/Dgf7pD_MRr8/"}
+    {
+     "label": "Reel 1",
+     "url": "https://www.instagram.com/clipwave.eg/reel/Dgf773Qspmf/"
+    },
+    {
+     "label": "Reel 2",
+     "url": "https://www.instagram.com/clipwave.eg/reel/Dgf7pD_MRr8/"
+    }
    ]
   },
   {
@@ -42,14 +64,14 @@
  "earnings": [
   {
    "name": "Reddit Reviews",
-   "note": "5 clips pending review, 0 approved",
-   "amount": 0.0,
+   "note": "6 clips pending review, 0 approved",
+   "amount": 0,
    "status": "pending"
   },
   {
    "name": "FOTMOB",
    "note": "1 clip pending review",
-   "amount": 0.0,
+   "amount": 0,
    "status": "pending"
   }
  ]
