@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-03 23:12",
+ "total_views": 65,
+ "total_note": "Approximate, YouTube count from Studio",
+ "platforms": [
+  {
+   "name": "YouTube",
+   "handle": "Clip Wave",
+   "clips": 4,
+   "views": 65,
+   "status": "live"
+  },
+  {
+   "name": "Instagram",
+   "handle": "@clipwave.eg",
+   "clips": 2,
+   "views": 0,
+   "status": "live"
+  },
+  {
+   "name": "TikTok",
+   "handle": "no account yet",
+   "clips": 0,
+   "views": 0,
+   "status": "not started"
+  }
+ ],
+ "earnings": [
+  {
+   "name": "Reddit Reviews",
+   "note": "5 clips pending review, 0 approved",
+   "amount": 0.0,
+   "status": "pending"
+  },
+  {
+   "name": "FOTMOB",
+   "note": "1 clip pending review",
+   "amount": 0.0,
+   "status": "pending"
+  }
+ ]
+}
