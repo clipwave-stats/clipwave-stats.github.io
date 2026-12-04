@@ -1,36 +1,21 @@
 {
- "updated": "2026-12-04 00:05",
- "total_views": 73,
+ "updated": "2026-12-04 11:36",
+ "total_views": 259,
  "total_note": "",
  "platforms": [
   {
    "name": "YouTube",
    "handle": "Clip Wave",
    "clips": 5,
-   "views": 73,
+   "views": 259,
    "status": "live",
    "url": "https://www.youtube.com/@MiniShogl",
    "links": [
-    {
-     "label": "Short 1",
-     "url": "https://youtube.com/shorts/byKCLTX2IuY"
-    },
-    {
-     "label": "Short 2",
-     "url": "https://youtube.com/shorts/XH-HYM-j81k"
-    },
-    {
-     "label": "Short 3",
-     "url": "https://youtube.com/shorts/SbtACVXGtRI"
-    },
-    {
-     "label": "Short 4",
-     "url": "https://youtube.com/shorts/L31lAkHwQTc"
-    },
-    {
-     "label": "Short 5",
-     "url": "https://youtube.com/shorts/DZg8PlCqSTs"
-    }
+    { "label": "Short 1", "url": "https://youtube.com/shorts/byKCLTX2IuY" },
+    { "label": "Short 2", "url": "https://youtube.com/shorts/XH-HYM-j81k" },
+    { "label": "Short 3", "url": "https://youtube.com/shorts/SbtACVXGtRI" },
+    { "label": "Short 4", "url": "https://youtube.com/shorts/L31lAkHwQTc" },
+    { "label": "Short 5", "url": "https://youtube.com/shorts/DZg8PlCqSTs" }
    ]
   },
   {
@@ -38,17 +23,11 @@
    "handle": "@clipwave.eg",
    "clips": 2,
    "views": 0,
-   "status": "live",
+   "status": "locked, pending verification",
    "url": "https://www.instagram.com/clipwave.eg/",
    "links": [
-    {
-     "label": "Reel 1",
-     "url": "https://www.instagram.com/clipwave.eg/reel/Dgf773Qspmf/"
-    },
-    {
-     "label": "Reel 2",
-     "url": "https://www.instagram.com/clipwave.eg/reel/Dgf7pD_MRr8/"
-    }
+    { "label": "Reel 1", "url": "https://www.instagram.com/clipwave.eg/reel/Dgf773Qspmf/" },
+    { "label": "Reel 2", "url": "https://www.instagram.com/clipwave.eg/reel/Dgf7pD_MRr8/" }
    ]
   },
   {
