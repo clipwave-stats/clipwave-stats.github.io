@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04 11:43",
+ "updated": "2026-12-04 12:01",
  "total_views": 259,
  "total_note": "",
  "platforms": [
   {
    "name": "YouTube",
    "handle": "Clip Wave",
-   "clips": 6,
+   "clips": 7,
    "views": 259,
    "status": "live",
    "url": "https://www.youtube.com/@MiniShogl",
@@ -16,7 +16,8 @@
     { "label": "Short 3", "url": "https://youtube.com/shorts/SbtACVXGtRI" },
     { "label": "Short 4", "url": "https://youtube.com/shorts/L31lAkHwQTc" },
     { "label": "Short 5", "url": "https://youtube.com/shorts/DZg8PlCqSTs" },
-    { "label": "Short 6", "url": "https://youtube.com/shorts/bmZjdlkJnlM" }
+    { "label": "Short 6", "url": "https://youtube.com/shorts/bmZjdlkJnlM" },
+    { "label": "Short 7", "url": "https://youtube.com/shorts/z4A8d0OY9vs" }
    ]
   },
   {
@@ -50,7 +51,7 @@
   },
   {
    "name": "FOTMOB",
-   "note": "2 clips pending review, 0 approved",
+   "note": "3 clips pending review, 0 approved",
    "amount": 0,
    "status": "pending"
   }
