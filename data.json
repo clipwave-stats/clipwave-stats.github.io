@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04 17:21",
- "total_views": 598,
- "total_note": "about, per Content Rewards count",
+ "updated": "2026-12-05 13:32",
+ "total_views": 1176,
+ "total_note": "across campaigns; Content Rewards: 9 submitted, 0 approved, 9 pending, 0 rejected",
  "platforms": [
   {
    "name": "YouTube",
@@ -11,13 +11,34 @@
    "status": "live",
    "url": "https://www.youtube.com/@MiniShogl",
    "links": [
-    { "label": "Short 1", "url": "https://youtube.com/shorts/byKCLTX2IuY" },
-    { "label": "Short 2", "url": "https://youtube.com/shorts/XH-HYM-j81k" },
-    { "label": "Short 3", "url": "https://youtube.com/shorts/SbtACVXGtRI" },
-    { "label": "Short 4", "url": "https://youtube.com/shorts/L31lAkHwQTc" },
-    { "label": "Short 5", "url": "https://youtube.com/shorts/DZg8PlCqSTs" },
-    { "label": "Short 6", "url": "https://youtube.com/shorts/bmZjdlkJnlM" },
-    { "label": "Short 7", "url": "https://youtube.com/shorts/z4A8d0OY9vs" }
+    {
+     "label": "Short 1",
+     "url": "https://youtube.com/shorts/byKCLTX2IuY"
+    },
+    {
+     "label": "Short 2",
+     "url": "https://youtube.com/shorts/XH-HYM-j81k"
+    },
+    {
+     "label": "Short 3",
+     "url": "https://youtube.com/shorts/SbtACVXGtRI"
+    },
+    {
+     "label": "Short 4",
+     "url": "https://youtube.com/shorts/L31lAkHwQTc"
+    },
+    {
+     "label": "Short 5",
+     "url": "https://youtube.com/shorts/DZg8PlCqSTs"
+    },
+    {
+     "label": "Short 6",
+     "url": "https://youtube.com/shorts/bmZjdlkJnlM"
+    },
+    {
+     "label": "Short 7",
+     "url": "https://youtube.com/shorts/z4A8d0OY9vs"
+    }
    ]
   },
   {
@@ -28,8 +49,14 @@
    "status": "locked, pending verification",
    "url": "https://www.instagram.com/clipwave.eg/",
    "links": [
-    { "label": "Reel 1", "url": "https://www.instagram.com/clipwave.eg/reel/Dgf773Qspmf/" },
-    { "label": "Reel 2", "url": "https://www.instagram.com/clipwave.eg/reel/Dgf7pD_MRr8/" }
+    {
+     "label": "Reel 1",
+     "url": "https://www.instagram.com/clipwave.eg/reel/Dgf773Qspmf/"
+    },
+    {
+     "label": "Reel 2",
+     "url": "https://www.instagram.com/clipwave.eg/reel/Dgf7pD_MRr8/"
+    }
    ]
   },
   {
@@ -45,13 +72,13 @@
  "earnings": [
   {
    "name": "Reddit Reviews",
-   "note": "6 clips pending review, 0 approved",
+   "note": "127 views; 6 clips pending review, 0 approved",
    "amount": 0,
    "status": "pending"
   },
   {
    "name": "FOTMOB",
-   "note": "3 clips pending review, 0 approved",
+   "note": "1,049 views (Team of the Week 893, Tottenham-Fulham 150, Premier League table 6); 3 clips pending review, 0 approved",
    "amount": 0,
    "status": "pending"
   }
